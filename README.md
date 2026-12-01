@@ -4,11 +4,12 @@
 
 > 永久免费云服务器/VPS精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **30** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **31** 条
 
-### 免费服务器大全（30 条）
+### 免费服务器大全（31 条）
 
-- [GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/159) `已核实 · 免卡` — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装 Docker、Python、Node、… · 11-28
+- [orkestr 免费主机：欧盟 6 区部署，0.25 核 + 512MB 内存 + 100GB 流量，支持 Docker，免绑卡](https://www.aiworkhard.com/a/165) `已核实 · 免卡` — orkestr.eu 是罗马尼亚公司 WhiteCloud Project 做的欧盟托管平台，免费 Starter 档能部署网站和全栈应用：给 0.25 vCPU、512MB 内存… · 11-30
+- [GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/159) `已核实 · 免卡` — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装 Docker、Python、Node、… · 11-30
 - [LiveTerminal · Cyber Monday 免费 VPS 12 个月 · 4 核 8GB / 赫尔辛基 / 不限流量](https://www.aiworkhard.com/a/158) `已注册 · 升级待确认` — LiveTerminal.ai 黑五活动：新用户注册，Lite 套餐（原价 $9.99/月）免费 12 个月。配置 4 vCPU AMD Ryzen 9 7950X3D（共享）、8… · 11-28
 - [Layero · 俄罗斯免费部署网站 & 全栈应用：5 项目/月 100 构建/15GB 流量 · 免卡（详细攻略）](https://www.aiworkhard.com/a/156) `已核实 · 免卡` — Layero 俄罗斯免费部署平台：免费档 0 卢布永久、5 个项目、每月 100 次构建、流量 15GB/月、请求 30 万次/月，静态站和 Next.js/Nuxt 等全栈应用都… · 11-27
 - [NeoHeberg · 免费 VPS 512MB / 5GB SSD 免卡 · 纯 IPv6（看广告攒 Coin 可换独立 IPv4）](https://www.aiworkhard.com/a/155) `已注册 · 续期待确认` — NeoHeberg 免费 VPS：法国巴黎机房，512MB 内存 / 5GB SSD / 25% vCPU，Debian 13，root 权限；每个账号 1 台免费，不用 Coin… · 11-28
