@@ -2,10 +2,11 @@
 
 > Free / permanent VPS hosting picks · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **33** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **34** entries
 
-### Free Servers / VPS (33)
+### Free Servers / VPS (34)
 
+- [Simafri · 免费 VPS 无到期日：0.5 核 512MB root 全给，代价是自有域名+排队+首页挂链接](https://www.aiworkhard.com/a/179) `已核实 · 免卡` — Simafri 免费 VPS 是欧洲机房的一台 Linux 服务器：0.5 vCPU、512MB 内存 + 1GB swap、5GB NVMe，root + SSH + Docke… · 12-13
 - [VPSFree (vpsfree.io) · 免费 VPS：192MB/3GB NVMe · 免卡免KYC 根SSH · 阿姆斯特丹/法兰克福 · 看广告续期](https://www.aiworkhard.com/a/168) `已核实 · 免卡` — vpsfree.io 的免费 NAT VPS：192MB 内存 + 3GB NVMe、阿姆斯特丹/法兰克福，全免（邮箱注册、无需绑卡/实名），根 SSH、Ubuntu/Debian… · 12-07
 - [switched.cloud · 免费 VPS 主机：根 SSH / 可搭节点 / Token 续期 · 巴黎 · 多人实测](https://www.aiworkhard.com/a/167) `已核实 · 根SSH` — switched.cloud 免费 VPS（Zaleris 出品，与 plugged.host 同源）：开箱即根 SSH（Debian 13/Alpine），官方明说可装任意软件（… · 12-07
 - [orkestr 免费主机：欧盟 6 区部署，0.25 核 + 512MB 内存 + 100GB 流量，支持 Docker，免绑卡](https://www.aiworkhard.com/a/165) `已核实 · 免卡` — orkestr.eu 是罗马尼亚公司 WhiteCloud Project 做的欧盟托管平台，免费 Starter 档能部署网站和全栈应用：给 0.25 vCPU、512MB 内存… · 11-30
