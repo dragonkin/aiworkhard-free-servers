@@ -4,10 +4,13 @@
 
 > 永久免费云服务器/VPS精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **34** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **37** 条
 
-### 免费服务器大全（34 条）
+### 免费服务器大全（37 条）
 
+- [molab · 免费云 Notebook：默认 4 核 32GB、单次 12 小时，RTX Pro 6000 96GB GPU 需申请开通](https://www.aiworkhard.com/a/184) `已核实 · 免费（GPU 需申请）` — molab 是 marimo 的免费云端 Python notebook，定位就是 Colab 替代品：打开 molab.new 就能写，默认每个 notebook 给 4 核 C… · 12-16
+- [Modal · 每月免费 $30 GPU/CPU 算力：Starter $0 月费，但需手机验证+绑卡，Model APIs 不抵扣](https://www.aiworkhard.com/a/183) `已核实 · 需验证绑卡` — Modal 是无服务器算力平台：Python 函数加个装饰器就能在云端跑 CPU/GPU，按秒计费、闲置不收费。官网定价页明文：Starter 档月费 $0，每月含 $30 免费算… · 12-16
+- [Daytona · 免费 $200 沙箱算力：免卡注册，1 核 1G 约跑 3,000 小时，免费额度不能跑 GPU](https://www.aiworkhard.com/a/182) `已核实 · 免卡` — Daytona 是给 AI agent 跑代码的隔离沙箱：毫秒级拉起一台带独立内核、文件系统和网络栈的完整电脑，Python/TypeScript 都能调。官网定价页明文：含 $2… · 12-15
 - [Simafri · 免费 VPS 无到期日：0.5 核 512MB root 全给，代价是自有域名+排队+首页挂链接](https://www.aiworkhard.com/a/179) `已核实 · 免卡` — Simafri 免费 VPS 是欧洲机房的一台 Linux 服务器：0.5 vCPU、512MB 内存 + 1GB swap、5GB NVMe，root + SSH + Docke… · 12-13
 - [VPSFree (vpsfree.io) · 免费 VPS：192MB/3GB NVMe · 免卡免KYC 根SSH · 阿姆斯特丹/法兰克福 · 看广告续期](https://www.aiworkhard.com/a/168) `已核实 · 免卡` — vpsfree.io 的免费 NAT VPS：192MB 内存 + 3GB NVMe、阿姆斯特丹/法兰克福，全免（邮箱注册、无需绑卡/实名），根 SSH、Ubuntu/Debian… · 12-07
 - [switched.cloud · 免费 VPS 主机：根 SSH / 可搭节点 / Token 续期 · 巴黎 · 多人实测](https://www.aiworkhard.com/a/167) `已核实 · 根SSH` — switched.cloud 免费 VPS（Zaleris 出品，与 plugged.host 同源）：开箱即根 SSH（Debian 13/Alpine），官方明说可装任意软件（… · 12-07
