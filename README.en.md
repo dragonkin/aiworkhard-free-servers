@@ -2,10 +2,12 @@
 
 > Free / permanent VPS hosting picks · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **37** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **39** entries
 
-### Free Servers / VPS (37)
+### Free Servers / VPS (39)
 
+- [E2B 免费 $100 沙箱算力：Hobby 档免月费，10 并发、单次 1 小时，给 AI agent 跑代码](https://www.aiworkhard.com/a/192) `已核实 · $100额度` — E2B 是给 AI agent 用的隔离沙箱云：agent 要跑代码、装包、处理文件时，开一台一次性 Linux 机器用完即弃。定价页明文 Hobby 档 FREE、含 $100 … · 12-18
+- [Anyscale 免费 $100 GPU 算力额度：新账号领，A100 约跑 20 小时、T4 约 176 小时](https://www.aiworkhard.com/a/189) `已核实 · $100 额度` — Anyscale 是 Ray 团队做的托管分布式计算平台，定价页明文写新账号 Get started with $100 credit（100 美元 Anyscale Credit… · 12-17
 - [molab · 免费云 Notebook：默认 4 核 32GB、单次 12 小时，RTX Pro 6000 96GB GPU 需申请开通](https://www.aiworkhard.com/a/184) `已核实 · 免费（GPU 需申请）` — molab 是 marimo 的免费云端 Python notebook，定位就是 Colab 替代品：打开 molab.new 就能写，默认每个 notebook 给 4 核 C… · 12-16
 - [Modal · 每月免费 $30 GPU/CPU 算力：Starter $0 月费，但需手机验证+绑卡，Model APIs 不抵扣](https://www.aiworkhard.com/a/183) `已核实 · 需验证绑卡` — Modal 是无服务器算力平台：Python 函数加个装饰器就能在云端跑 CPU/GPU，按秒计费、闲置不收费。官网定价页明文：Starter 档月费 $0，每月含 $30 免费算… · 12-16
 - [Daytona · 免费 $200 沙箱算力：免卡注册，1 核 1G 约跑 3,000 小时，免费额度不能跑 GPU](https://www.aiworkhard.com/a/182) `已核实 · 免卡` — Daytona 是给 AI agent 跑代码的隔离沙箱：毫秒级拉起一台带独立内核、文件系统和网络栈的完整电脑，Python/TypeScript 都能调。官网定价页明文：含 $2… · 12-15
