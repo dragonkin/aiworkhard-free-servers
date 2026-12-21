@@ -4,10 +4,11 @@
 
 > 永久免费云服务器/VPS精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **39** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **40** 条
 
-### 免费服务器大全（39 条）
+### 免费服务器大全（40 条）
 
+- [Sandscale 免费沙箱算力：每月 100 vCPU 小时，3 台 2 核微虚拟机给 AI agent 跑代码](https://www.aiworkhard.com/a/196) `已核实 · 永久免费档` — Sandscale 是给 AI agent 用的隔离算力：每个 sandbox 是一台独立 Firecracker 微虚拟机（独立内核，不是共享内核的容器），另有常驻 worksp… · 12-20
 - [E2B 免费 $100 沙箱算力：Hobby 档免月费，10 并发、单次 1 小时，给 AI agent 跑代码](https://www.aiworkhard.com/a/192) `已核实 · $100额度` — E2B 是给 AI agent 用的隔离沙箱云：agent 要跑代码、装包、处理文件时，开一台一次性 Linux 机器用完即弃。定价页明文 Hobby 档 FREE、含 $100 … · 12-18
 - [Anyscale 免费 $100 GPU 算力额度：新账号领，A100 约跑 20 小时、T4 约 176 小时](https://www.aiworkhard.com/a/189) `已核实 · $100 额度` — Anyscale 是 Ray 团队做的托管分布式计算平台，定价页明文写新账号 Get started with $100 credit（100 美元 Anyscale Credit… · 12-17
 - [molab · 免费云 Notebook：默认 4 核 32GB、单次 12 小时，RTX Pro 6000 96GB GPU 需申请开通](https://www.aiworkhard.com/a/184) `已核实 · 免费（GPU 需申请）` — molab 是 marimo 的免费云端 Python notebook，定位就是 Colab 替代品：打开 molab.new 就能写，默认每个 notebook 给 4 核 C… · 12-16
